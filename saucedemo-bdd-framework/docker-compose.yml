@@ -1,0 +1,6 @@
+# Local Redis for the @redis scenarios:  docker compose up -d && npm run seed
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
